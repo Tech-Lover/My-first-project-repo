@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="Viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hover Reveal Cards</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .hover-card {
+            position: relative;
+            width: 200px;
+            height: 300px;
+            perspective: 1000px;
+        }
+
+        .card-front,
+        .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            transition: transform 0.7s ease;
+            backface-visibility: hidden;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card-front {
+            transform: rotateY(0deg);
+            z-index: 2;
+        }
+
+        .card-back {
+            transform: rotateY(180deg);
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+
+        .hover-card:hover .card-front {
+            transform: rotateY(-180deg);
+        }
+
+        .hover-card:hover .card-back {
+            transform: rotateY(0deg);
+        }
+
+        .hover-card:hover {
+            box-shadow: 0 0 30-x rgba(255, 255, 255, 0.5), 0 0 60px rgba(0, 140, 255, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="card-container">
+        <div class="hover-card">
+            <div class="card-front">01</div>
+            <div class="card-back">
+                <p>"You made me smile when I needed it most."</p>
+            </div>
+        </div>
+        <div class="hover-card">
+            <div class="card-front">02</div>
+            <div class="card-back">
+                <p>"Your favourite color is blue. Peaceful, strong, deep-just like you."</p>
+            </div>
+        </div>
+        <div class="hover-card">
+            <div class="card-front">03</div>
+            <div class="card-back">
+                <p>"Criminal Minds and kind hearts-that's what connects us."</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

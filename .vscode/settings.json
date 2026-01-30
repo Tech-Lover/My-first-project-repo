@@ -1,0 +1,8 @@
+{
+    "liveServer.settings.useLocalIp": true,
+    "liveServer.settings.host": "192.168.1.225",
+    "liveServer.settings.proxy": {
+        "proxyUri": "http://192.168.1.225"
+    },
+    "liveServer.settings.useWebExt": true
+}

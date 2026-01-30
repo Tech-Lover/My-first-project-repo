@@ -1,0 +1,254 @@
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        background-size: cover;
+        min-height: 100vh;
+    }
+    .card-container {
+        flex-direction: column;
+        gap: 18px;
+        align-items: center;
+        margin-top: 50px;
+        margin-left: 85vw;
+    }
+    .hover-card {
+        width: 90vw;
+        max-width: 350px;
+        height: 220px;
+    }
+    .card-front,
+    .card-back {
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+    .page-title {
+        font-size: 2rem;
+        width: 100%;
+        text-align: center;
+        position: static;
+        margin-top: 10px;
+        margin-bottom: 4px;
+        padding: 0 10px;
+    }
+    .page-opener {
+        font-size: 1rem;
+        width: 100%;
+        text-align: center;
+        position: static;
+        margin-top: 80px;
+        padding: 0 10px;
+    }
+    .title-glow {
+        font-size: 1.1rem;
+        margin-top: 0;
+    }
+    .back-btn {
+        width: 90vw;
+        max-width: 350px;
+        font-size: 1rem;
+        padding: 8px 0;
+    }
+}
+body {
+            margin: 0;
+            padding: 40px;
+            font-family: 'Segoe UI', sans-serif;
+            background: url('https://static.vecteezy.com/system/resources/previews/022/326/117/large_2x/of-a-sunset-silhouette-with-a-person-standing-on-a-beach-at-sunset-generative-ai-free-photo.jpg');
+            background-size: contain;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .hover-card {
+            position: relative;
+            width: 200px;
+            height: 300px;
+            perspective: 1000px;
+        }
+
+        .card-front,
+        .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2.5rem;
+            transition: transform 0.7s ease;
+            backface-visibility: hidden;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            padding: 20px;
+        }
+
+        .card-front {
+            transform: rotateY(0deg);
+            z-index: 2;
+        }
+
+        .card-back {
+            transform: rotateY(180deg);
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+
+        .hover-card:hover .card-front {
+            transform: rotateY(-180deg);
+        }
+
+        .hover-card:hover .card-back {
+            transform: rotateY(0deg);
+        }
+
+        .hover-card:hover {
+            box-shadow: 0 0 30-x rgba(255, 255, 255, 0.5), 0 0 60px rgba(0, 140, 255, 0.3);
+        }
+
+        .page-title {
+            font-size: 3rem;
+            text-align: center;
+            position: absolute;
+            top: 0;
+            left: 25%;
+            width: 50%;
+            color: #fff;
+            font-family: 'Caveat', cursive;
+            animation: fadeInUp 1.5s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .page-opener {
+            font-size: 1.5rem;
+            text-align: center;
+            position: absolute;
+            top: 75px;
+            left: 25%;
+            width: 50%;
+            color: #fff;
+            font-family: 'Caveat', cursive;
+            animation: fadeInUp 2s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .back-btn {
+            display: inline-block;
+            margin-top: 125rem;
+            margin-right: 300px;
+            text-align: center;
+            padding: 10px 25px;
+            border-radius: 999px;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 200, 0, 0.4);
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(255, 200, 0, 0.6),
+            0 0 30px rgba(255, 220, 100, 0.3);
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 20px rgba(255, 200, 0, 0.8),
+            0 0 40px rgba(255, 200, 0, 0.4);
+        }
+
+        @keyframes sunnyPulse {
+            0%, 100% {
+                box-shadow: 0 0 15px rgba(255, 200, 0, 0.6),
+                0 0 30px rgba(255, 220, 100, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 25px rgba(255, 200, 0, 0.8),
+                0 0 50px rgba(255, 220, 100, 0.4);
+            }
+        }
+
+        .back-btn {
+            animation: sunnyPulse 3s ease-in-out infinite;
+        }
+
+        .title-glow {
+            text-align: center;
+            font-size: 1.5rem;
+            color: #ffdbfa;
+            margin-top: -10px;
+            animation: twinkle 2s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            from {
+                opacity: 0.4;
+                transform: scale(1);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+
+        .content {
+            text-align: center;
+            padding: 50px 20px;
+            font-size: 1.5rem;
+        }
+
+        .main-header {
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        span {
+            color: blue;
+        }
+
+.card-img {
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-top: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    display: block;
+    background: #fff2;
+}
+
+
+
